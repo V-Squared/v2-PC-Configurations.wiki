@@ -30,10 +30,10 @@ A classified and ordered list of all PC Parts used in all V²PC Configurations /
 # V²PC Parts
 ## Mini Barebone
 
-| <h2>V²Case <a name="v2-case"></h2> | V²PC Name<br>Vendor Name<br>Vendor Shop | Description  | Amazon US<br>Amazon World<br>Newegg|
+| <h2>V²Case <a name="v2-case"></h2> | V²PC&nbsp;Specs<br>Vendor&nbsp;Specs<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
 |:----------|:---------------:|:---------------|:---------------:|
-|![][viase-tiny-icon]|
-|![][viase-mini-icon]|
+|![][viase-tiny-icon]| <a name="v2-case-tiny">V²Case&nbsp;Tiny</a><br><a name="vicase-tiny">ViCase&nbsp;Tiny</a> | Quality 3L Aluminum Mini ITX Case: 65W TDB CPU, 2 x 2.5", V²PC Booster compatible
+|![][viase-mini-icon]| 
 |![][viase-small-icon]|
 
 Note: If you are a PC Case maker and you make a V²PC compatible case, please contact us by opening an Issue so that we can list you here to promote your product!
