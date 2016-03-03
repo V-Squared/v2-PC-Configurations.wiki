@@ -1,1 +1,1 @@
-Welcome to the v2-ViPC-Configurations wiki!
+Welcome to the V²PC-Configurations wiki!
