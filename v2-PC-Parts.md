@@ -1,5 +1,5 @@
 # What is V²PC Parts Page
-A classified and ordered list of all PC Parts used in all V²PC Configurations / Models with links to online shops. For more information → [V²PC User Stories](v2-pc-user-stories) and → [V²PC Benefits](v2-pc-benefits).
+A classified and ordered list of all PC Parts used in all V²PC Configurations / Models with links to online shops. For more information → [V²PC User Stories](#v2-pc-user-stories) and → [V²PC Benefits](#v2-pc-benefits).
 
 
 <br>
@@ -30,11 +30,11 @@ A classified and ordered list of all PC Parts used in all V²PC Configurations /
 # V²PC Parts
 ## Mini Barebone
 
-| <h2>V²Case <a name="v2-case"></h2> | V²PC&nbsp;Specs<br>Vendor&nbsp;Specs<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
-|:----------|:---------------:|:---------------|:---------------:|
-|![][viase-tiny-icon]| <a name="v2-case-tiny">V²Case-Tiny</a><br><a name="vicase-tiny">ViCase&nbsp;Tiny</a> | Quality 3L Aluminum Mini ITX Case: 65W TDB CPU, 2 x 2.5", V²PC Booster compatible
-|![][viase-mini-icon]| 
-|![][viase-small-icon]|
+| <h2>V²Case <a name="v2-case"></h2> | V²&nbsp;Reference<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|Guide<br>Price<br>USD|
+|:----------|:---------------:|:---------------|:---------------:|:---------------:|
+|![][viase-tiny-icon]| <a name="v2-case-tiny">V²Case-Tiny</a><br><a name="vicase-tiny">ViCase&nbsp;Tiny</a> | Quality 3L Aluminum Mini ITX Case: 65W TDB CPU, 2 x 2.5", V²PC Booster compatible |     | $79 |
+|![][viase-mini-icon]|  |  |  | $129 |
+|![][viase-small-icon]|  |  |      | $149 |
 
 Note: If you are a PC Case maker and you make a V²PC compatible case, please contact us by opening an Issue so that we can list you here to promote your product!
 
@@ -44,22 +44,26 @@ Note: If you are a PC Case maker and you make a V²PC compatible case, please co
 
 <br><br>
 
-| <h2>Motherboard <a name="motherboard"></h2> | V²PC&nbsp;Name<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
-|:----------|:---------------:|:---------------|:---------------:|
-|![][mobo-AMD-e-icon]|<nobr><a name="v2-amd-entry-mobo">V²AMD-Entry-Mobo</a></nobr> | Mini-ITX, AM1 Socket, picoATX PSU integrated on Mobo.
-|![][mobo-intel-m-icon]|<a name="v2-intel-mid-mobo">V²AMD&nbsp;Entry&nbsp;Mobo</a> | Minit-ITX, 1151 Socket, RAID SATA
-|![][mobo-intel-h-icon]|<a name="v2-intel-high-mobo">V²AMD&nbsp;Entry&nbsp;Mobo</a>| Minit-ITX, 1151 Socket, RAID SATA, M.2 PCIe, 4k @ 60 Hz on Mobo
+| <h2>Motherboard <a name="motherboard"></h2> | V²&nbsp;Reference<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon<br>Countries<br>Newegg|Guide<br>Price<br>USD|
+|:----------|:---------------:|:---------------|:---------------:|:---------------:|
+|![][mobo-amd-e-icon]|<nobr><a name="v2-amd-entry-mobo">V²AMD-Entry-Mobo</a></nobr><br>[MSI-AM1][msi-am1-page] | Mini-ITX, AM1 Socket, DDR3 |Amazon<br>[US][msi-am1-amz] DE UK<br>[Newegg][msi-am1-egg] | $44<br>$35
+|![][mobo-intel-m-icon]|<a name="v2-intel-mid-mobo">V²Intel&nbsp;Mid&nbsp;Mobo</a> | Minit-ITX, 1151 Socket, DDR4, RAID SATA
+|![][mobo-intel-h-icon]|<a name="v2-intel-high-mobo">V²Intel&nbsp;High&nbsp;Mobo</a>| Minit-ITX, 1151 Socket, DDR4, RAID SATA, M.2 PCIe, 4k @ 60 Hz on Mobo |
 
 
-[mobo-AMD-e-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-AMD-Shade-Entry.png
+[mobo-amd-e-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-AMD-Shade-Entry.png
 [mobo-intel-m-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-Mid-Intel.png
 [mobo-intel-h-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-High-Intel.png
+
+[msi-am1-page]: https://www.msi.com/product/motherboard/AM1I.html#hero-specification
+[msi-am1-egg]: http://www.newegg.com/Product/Product.aspx?Item=N82E16813130759
+[msi-am1-amz]: http://www.amazon.com/MSI-AM1I-Motherboard/dp/B00K4DUY86 
 
 More information → [V²►How to choose the right motherboard](https://github.com/V-Squared/v2-How-to-DIY-Mini-PC/wiki/How-to-choose-the-Motherboard)
 
 <br><br>
 
-| <h2>CPU Cooler <a name="cpu-cooler"></h2> | V²PC&nbsp;Name<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
+| <h2>CPU Cooler <a name="cpu-cooler"></h2> | V²&nbsp;Reference<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
 |:----------|:---------------:|:---------------|:---------------:|
 |![][cooler-m-icon]|<a name="v2-cooler-m">V²Cooler-M</a>|
 |![][cooler-l-icon]|
