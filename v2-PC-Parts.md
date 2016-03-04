@@ -32,7 +32,7 @@ A classified and ordered list of all PC Parts used in all V²PC Configurations /
 
 | <h2>V²Case <a name="v2-case"></h2> | V²PC&nbsp;Specs<br>Vendor&nbsp;Specs<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
 |:----------|:---------------:|:---------------|:---------------:|
-|![][viase-tiny-icon]| <a name="v2-case-tiny">V²Case&nbsp;Tiny</a><br><a name="vicase-tiny">ViCase&nbsp;Tiny</a> | Quality 3L Aluminum Mini ITX Case: 65W TDB CPU, 2 x 2.5", V²PC Booster compatible
+|![][viase-tiny-icon]| <a name="v2-case-tiny">V²Case-Tiny</a><br><a name="vicase-tiny">ViCase&nbsp;Tiny</a> | Quality 3L Aluminum Mini ITX Case: 65W TDB CPU, 2 x 2.5", V²PC Booster compatible
 |![][viase-mini-icon]| 
 |![][viase-small-icon]|
 
@@ -46,7 +46,7 @@ Note: If you are a PC Case maker and you make a V²PC compatible case, please co
 
 | <h2>Motherboard <a name="motherboard"></h2> | V²PC&nbsp;Name<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
 |:----------|:---------------:|:---------------|:---------------:|
-|![][mobo-AMD-e-icon]|<a name="v2-amd-entry-mobo">V²AMD&#8209;Entry&#8209;Mobo</a> | Mini-ITX, AM1 Socket, picoATX PSU integrated on Mobo.
+|![][mobo-AMD-e-icon]|<nobr><a name="v2-amd-entry-mobo">V²AMD-Entry-Mobo</a></nobr> | Mini-ITX, AM1 Socket, picoATX PSU integrated on Mobo.
 |![][mobo-intel-m-icon]|<a name="v2-intel-mid-mobo">V²AMD&nbsp;Entry&nbsp;Mobo</a> | Minit-ITX, 1151 Socket, RAID SATA
 |![][mobo-intel-h-icon]|<a name="v2-intel-high-mobo">V²AMD&nbsp;Entry&nbsp;Mobo</a>| Minit-ITX, 1151 Socket, RAID SATA, M.2 PCIe, 4k @ 60 Hz on Mobo
 
