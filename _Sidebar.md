@@ -1,2 +1,5 @@
 * [[Home]]
 * [[V²PC Parts|v2-PC-Parts]]
+* [[V²PC Configurations|v2-PC-Configs]]
+   * [[V²PC-1|v2-PC-1]]
+   * [[V²PC-750|v2-PC-750]]
