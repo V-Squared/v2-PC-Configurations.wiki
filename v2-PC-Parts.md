@@ -44,29 +44,31 @@ Note: If you are a PC Case maker and you make a V²PC compatible case, please co
 
 <br><br>
 
-| <h2>Motherboard <a name="motherboard"></h2> | V²PC Name<br>Vendor Name<br>Vendor Shop | Description  | Amazon US<br>Amazon World<br>Newegg |
+| <h2>Motherboard <a name="motherboard"></h2> | V²PC&nbsp;Name<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
 |:----------|:---------------:|:---------------|:---------------:|
-|![][mobo-AMD-e-icon]|
-|![][mobo-intel-m-icon]|
-|![][mobo-intel-h-icon]|
+|![][mobo-AMD-e-icon]|<a name="v2-amd-entry-mobo">V²AMD&#8209;Entry&#8209;Mobo</a> | Mini-ITX, AM1 Socket, picoATX PSU integrated on Mobo.
+|![][mobo-intel-m-icon]|<a name="v2-intel-mid-mobo">V²AMD&nbsp;Entry&nbsp;Mobo</a> | Minit-ITX, 1151 Socket, RAID SATA
+|![][mobo-intel-h-icon]|<a name="v2-intel-high-mobo">V²AMD&nbsp;Entry&nbsp;Mobo</a>| Minit-ITX, 1151 Socket, RAID SATA, M.2 PCIe, 4k @ 60 Hz on Mobo
 
 
 [mobo-AMD-e-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-AMD-Shade-Entry.png
 [mobo-intel-m-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-Mid-Intel.png
 [mobo-intel-h-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-High-Intel.png
+
+More information → [V²►How to choose the right motherboard](https://github.com/V-Squared/v2-How-to-DIY-Mini-PC/wiki/How-to-choose-the-Motherboard)
 
 <br><br>
 
-| <h2>CPU Cooler <a name="cpu-cooler"></h2> | V²PC Name<br>Vendor Name  | Description  | Amazon US<br>Amazon World<br>Newegg |
+| <h2>CPU Cooler <a name="cpu-cooler"></h2> | V²PC&nbsp;Name<br>Vendor&nbsp;Page<br>Vendor&nbsp;Shop | Description  | Amazon&nbsp;US<br>Amazon&nbsp;World<br>Newegg|
 |:----------|:---------------:|:---------------|:---------------:|
-|![][mobo-AMD-e-icon]|
-|![][mobo-intel-m-icon]|
-|![][mobo-intel-h-icon]|
+|![][cooler-m-icon]|<a name="v2-cooler-m">V²Cooler-M</a>|
+|![][cooler-l-icon]|
+|![][cooler-xl-icon]|
 
 
-[mobo-AMD-e-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-AMD-Shade-Entry.png
-[mobo-intel-m-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-Mid-Intel.png
-[mobo-intel-h-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/Third-party/MotherBoard/MoBo-High-Intel.png
+[cooler-m-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/ViCase/ViCase-Cooler/ViCase-Cooler-M160x90.jpg
+[cooler-l-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/ViCase/ViCase-Cooler/ViCase-Cooler-L-90P.jpg
+[cooler-xl-icon]: http://v-squared.github.io/v2-Configurator/images/expansion/config/ViCase/ViCase-Cooler/ViCase-Cooler-XL-90P.jpg
 
 <br><br>
 
